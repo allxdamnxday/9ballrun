@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:cloudinary.com)",
+      "Bash(npx create-next-app@14:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
